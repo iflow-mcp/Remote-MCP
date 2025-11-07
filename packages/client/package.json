@@ -1,5 +1,5 @@
 {
-  "name": "@remote-mcp/client",
+  "name": "iflow-mcp_remote-mcp",
   "version": "0.1.0",
   "type": "module",
   "access": "public",
